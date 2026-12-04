@@ -67,6 +67,10 @@ var ServerEvents = {
                 }
             }
         }
+        // 删配方：记一行，测试里能看出「先删后加」的顺序有没有写反
+        recipes.remove = function (o) {
+            __log.push('REMOVE ' + JSON.stringify(o))
+        }
         recipes.shaped = function () { return { id: function (i) { __log.push(i) } } }
         recipes.shapeless = function () { return { id: function (i) { __log.push(i) } } }
         cb(recipes)

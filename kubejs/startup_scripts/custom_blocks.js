@@ -37,6 +37,19 @@ StartupEvents.registry('block', event => {
         .item(item => item.displayName('蒸汽机壳'))
         .texture('kubejs:block/steam_casing')
 
+    // ---- 气动机械框架：气动机台的骨架，外圈钢框 + 黄铜铆钉 ----------
+    // 配方与吃它的机台见 server_scripts/pneumatic/machine_frame.js，
+    // 口径与改动清单见 docs/PNEUMATIC_MACHINE_FRAME.md。
+    event.create('pneumatic_machine_frame')
+        .displayName('气动机械框架')
+        .soundType('metal')
+        .hardness(4)
+        .resistance(9)
+        .requiresTool()
+        .tag('minecraft:mineable/pickaxe')
+        .item(item => item.displayName('气动机械框架'))
+        .texture('kubejs:block/pneumatic_machine_frame')
+
     // ------------------------------------------------------------
     // 模板 A：六面不同贴图
     // ------------------------------------------------------------

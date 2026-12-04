@@ -22,7 +22,7 @@
 				item: { count: 1, id: "pneumaticcraft:thermopneumatic_processing_plant" }
 				type: "item"
 			}]
-			x: 12.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -51,7 +51,7 @@
 					type: "item"
 				}
 			]
-			x: 11.5d
+			x: 14.0d
 			y: 2.0d
 		}
 		{
@@ -70,7 +70,7 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 16.5d
 			y: 0.0d
 		}
 		{
@@ -95,7 +95,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -115,7 +115,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 7.5d
 			y: -2.0d
 		}
 		{
@@ -126,18 +126,18 @@
 				item: { count: 1, id: "pneumaticcraft:uv_light_box" }
 				type: "item"
 			}]
-			x: 18.5d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["57EE18783CC19EED"]
+			dependencies: ["7B20000000000120"]
 			id: "31204D143AE71F6C"
 			tasks: [{
 				id: "7B6B1D080EBDBB7C"
 				item: { count: 1, id: "pneumaticcraft:air_compressor" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 5.0d
 			y: 0.0d
 		}
 		{
@@ -158,7 +158,7 @@
 				item: { count: 1, id: "pneumaticcraft:compressed_iron_block" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 10.0d
 			y: 2.0d
 		}
 		{
@@ -208,7 +208,7 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
+			x: 11.5d
 			y: 2.0d
 		}
 		{
@@ -219,7 +219,7 @@
 				item: { count: 1, id: "pneumaticcraft:empty_pcb" }
 				type: "item"
 			}]
-			x: 17.0d
+			x: 19.5d
 			y: 0.0d
 		}
 		{
@@ -230,7 +230,7 @@
 				item: { count: 1, id: "pneumaticcraft:security_upgrade" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 7.5d
 			y: 2.0d
 		}
 		{
@@ -241,7 +241,7 @@
 				item: { count: 1, id: "pneumaticcraft:etching_acid_bucket" }
 				type: "item"
 			}]
-			x: 15.5d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -269,7 +269,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -296,7 +296,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 10.0d
 			y: -2.0d
 		}
 		{
@@ -322,7 +322,7 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -341,7 +341,7 @@
 				item: { count: 1, id: "pneumaticcraft:drone" }
 				type: "item"
 			}]
-			x: 21.5d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -368,7 +368,7 @@
 					type: "item"
 				}
 			]
-			x: 23.0d
+			x: 25.5d
 			y: 0.0d
 		}
 		{
@@ -379,7 +379,7 @@
 				item: { count: 1, id: "pneumaticcraft:yeast_culture_bucket" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: 11.5d
 			y: -2.0d
 		}
 		{
@@ -390,7 +390,7 @@
 				item: { count: 1, id: "pneumaticcraft:ethanol_bucket" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 13.0d
 			y: -2.0d
 		}
 		{
@@ -408,8 +408,19 @@
 					type: "item"
 				}
 			]
-			x: 11.5d
+			x: 14.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["57EE18783CC19EED"]
+			id: "7B20000000000120"
+			tasks: [{
+				id: "7B20000000000121"
+				item: { count: 1, id: "kubejs:pneumatic_machine_frame" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
 		}
 	]
 }

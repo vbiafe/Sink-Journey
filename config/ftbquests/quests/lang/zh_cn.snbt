@@ -9,8 +9,6 @@
 	chapter.25ACB136E49B8BB8.title: "第一小步"
 	chapter.2CC3684A36A6171B.title: "坠入深渊"
 	chapter.30F2A50B348E856E.title: "起源元素"
-	chapter.32C910BDF9B9291A.title: "水晶晶簇"
-	chapter.345D123B1DD75B75.title: "物质基础"
 	chapter.3F5A7C2B9E1D4A60.title: "原始时代"
 	chapter.4591D783FFFC8E8C.title: "电力时代"
 	chapter.514FD6A3F6EE847D.title: "外星科技"
@@ -104,12 +102,11 @@
 	quest.0688CF0589EE3128.quest_subtitle: "这是一种很漂亮的建材"
 	quest.0700487369043549.title: "EAEP/ECO L2"
 	quest.0706F92EF2C236B8.quest_desc: [
-		"八张蒸汽机壳，夹一颗黄铜之心，拼成蒸汽机机身。"
-		"机壳要铁板六张、青铜板两张、列车机壳一只。"
-		"这个时代所有机器都长在机身上。它是整章的地基。"
+		"想要承载高压蒸汽，你需要一个足够坚固的框架。"
+		"制作一些&a蒸汽机壳&r。它是后续几乎所有蒸汽时代机器的核心基底——在搭建好初步的金属板材加工线后，不妨多囤积一些！"
 	]
-	quest.0706F92EF2C236B8.quest_subtitle: "机身、蒸汽与压力"
-	quest.0706F92EF2C236B8.title: "蒸汽时代"
+	quest.0706F92EF2C236B8.quest_subtitle: "精密锻造的第一步"
+	quest.0706F92EF2C236B8.title: "动力基座：蒸汽机壳"
 	quest.07378D86C2B058BF.quest_desc: ["初入星界，探索异世界，窥见星辉魔法的踪迹。解锁到T3工作台与共鸣祭坛。"]
 	quest.07378D86C2B058BF.title: "星界T1"
 	quest.079D6EAF9A441826.quest_desc: [
@@ -215,12 +212,12 @@
 	quest.0C41A7B3D9E25713.quest_subtitle: "双段塔板"
 	quest.0C41A7B3D9E25713.title: "大型塔器"
 	quest.0C5D79478D494E93.quest_desc: [
-		"从物品里榨出液体：橡胶、树脂、植物油。"
-		"副产物是它最可爱的地方。"
-		"榨出来的液体装胶囊，或者接管道。"
+		"使用蒸汽提取机从生橡胶中高效提炼出橡胶，不仅如此，它还有很多作用"
+		""
+		"你会喜欢它的！"
 	]
 	quest.0C5D79478D494E93.quest_subtitle: "榨干最后一点"
-	quest.0C5D79478D494E93.title: "蒸汽提取机"
+	quest.0C5D79478D494E93.title: "精华萃取"
 	quest.0C64C102F22F0A8D.quest_desc: [
 		"2 块§a11N 多晶硅§f + 2000 mB §a液氦§f + 1 个§a铌钛线圈§f，磁控直拉炉 90 秒、512 FE/t，拉出一根§a器件级单晶硅棒§f。"
 		"这一档不提纯，提的是晶体质量：磁场压住熔体对流，氧含量和径向电阻率才够均匀。"
@@ -324,12 +321,12 @@
 	quest.15F9B4F39AC30284.quest_subtitle: "蒸汽与电的第一次握手"
 	quest.15F9B4F39AC30284.title: "电动蒸汽发生器"
 	quest.160B66057D2A2BC2.quest_desc: [
-		"蒸汽驱动的挤压机。板与外壳从此走流水线。"
-		"挤压原型机还得留着。它不要蒸汽。"
-		"板往下走，进切割机。"
+		"当你的冲压机已经敲不动那些高密度合金时，就该让液压与蒸汽接管了。"
+		""
+		"蒸汽压缩机能将金属锭压制成致密的板材"
 	]
 	quest.160B66057D2A2BC2.quest_subtitle: "压力之下"
-	quest.160B66057D2A2BC2.title: "蒸汽挤压机"
+	quest.160B66057D2A2BC2.title: "千钧重压"
 	quest.16B6A6EE43F7862F.quest_desc: [
 		"//......说实话，我很难想象深渊之中居然也能看到如此明媚和谐的场景，到底是什么在制造阳光，地上那些随处可见的阳辉吗？"
 		"//......我收回我刚刚说的话，这里终究是深渊，这里的怪物如此的可怕与强大。"
@@ -685,7 +682,7 @@
 		"产物概率比电动的低一点。蒸汽时代够用。"
 		"它只认九种金属。全矿种的洗选在电力时代。这条支线往下还有电解器与采石机。"
 	]
-	quest.285AC19CE5FBC3ED.quest_subtitle: "把石头还回去"
+	quest.285AC19CE5FBC3ED.quest_subtitle: "处理复合矿石"
 	quest.285AC19CE5FBC3ED.title: "蒸汽矿物分离器"
 	quest.28BD6CAC160150A9.quest_desc: [
 		"做一个富集仓！矿粉进去，同种矿的粉出两份。"
@@ -796,114 +793,6 @@
 	quest.34201481CF72171A.quest_desc: ["这是一种拙劣的合金锭，似乎只能用于某些土制方法制作的机器。"]
 	quest.34201481CF72171A.quest_subtitle: "对前世记忆的仿造"
 	quest.34201481CF72171A.title: "拙劣的合金"
-	quest.345D1000000000C1.quest_desc: [
-		"源点散落在世界各处。"
-		"提取器放在元素容器上。"
-		"把源点的元素抽成能用的量。"
-	]
-	quest.345D1000000000C1.quest_subtitle: "源点下面那台机器"
-	quest.345D1000000000C1.title: "元素提取器"
-	quest.345D1000000000C2.quest_desc: [
-		"原始碎片是生物沾到元素后结的晶。"
-		"四种元素，四种碎片。"
-		"碎片要蒸馏之后才好用。"
-	]
-	quest.345D1000000000C2.quest_subtitle: "元素与生物的结晶"
-	quest.345D1000000000C2.title: "原始碎片"
-	quest.345D1000000000C3.quest_desc: [
-		"灌注器把元素压进物品。"
-		"石头灌地元素，就成了白石。"
-		"这一台决定了后面所有器械。"
-	]
-	quest.345D1000000000C3.quest_subtitle: "把元素灌进料里"
-	quest.345D1000000000C3.title: "元素灌注器"
-	quest.345D1000000000C4.quest_desc: [
-		"火元素熔炉烧东西不吃燃料。"
-		"它吃的是火元素的供给。"
-	]
-	quest.345D1000000000C4.quest_subtitle: "不用煤的炉子"
-	quest.345D1000000000C4.title: "火元素熔炉"
-	quest.345D1000000000C5.quest_desc: [
-		"纯化器把矿石拆成纯净矿簇。"
-		"这一步和晶簇线接得上。"
-	]
-	quest.345D1000000000C5.quest_subtitle: "矿进，纯净矿簇出"
-	quest.345D1000000000C5.title: "矿石纯化器"
-	quest.345D1000000000C6.quest_desc: [
-		"聚合器把几种元素合在一起。"
-		"春涌水晶就是从这里来的。"
-	]
-	quest.345D1000000000C6.quest_subtitle: "两种元素合一"
-	quest.345D1000000000C6.title: "元素聚合器"
-	quest.345D1000000000C7.quest_desc: [
-		"至纯灌注器要四个台座围着。"
-		"每个台座接一种元素。"
-		"到这里，四种元素才第一次同框。"
-	]
-	quest.345D1000000000C7.quest_subtitle: "四种元素一起灌"
-	quest.345D1000000000C7.title: "至纯能量灌注器"
-	quest.345D1000000000D1.quest_desc: [
-		"八份粗铜加一个地元素碎片。"
-		"地元素管的是土里长出来的东西。"
-		"母岩只在通电时才会长芽。"
-	]
-	quest.345D1000000000D1.quest_subtitle: "地元素先喂它"
-	quest.345D1000000000D1.title: "铜母岩"
-	quest.345D1000000000D2.quest_desc: [
-		"母岩四周长出晶簇。"
-		"采下来是原矿，收率不如浮选。"
-		"它只把重复远征换成电费。"
-	]
-	quest.345D1000000000D2.quest_subtitle: "长满就能采"
-	quest.345D1000000000D2.title: "铜晶簇"
-	quest.345D1000000000D3.quest_desc: [
-		"石英母岩要一块铜母岩当模板。"
-		"模板会被吃掉，所以跳不了档。"
-		"再喂一个火元素碎片。"
-	]
-	quest.345D1000000000D3.quest_subtitle: "火元素烧出来的"
-	quest.345D1000000000D3.title: "石英母岩"
-	quest.345D1000000000D4.quest_desc: [
-		"石英是硅线的第一道料。"
-		"能长出来，硅线就不用一直挖。"
-	]
-	quest.345D1000000000D4.quest_subtitle: "硅线的第一道料"
-	quest.345D1000000000D4.title: "石英晶簇"
-	quest.345D1000000000D5.quest_desc: [
-		"绿宝石母岩吃气元素碎片。"
-		"模板换成石英母岩。"
-	]
-	quest.345D1000000000D5.quest_subtitle: "气元素那一档"
-	quest.345D1000000000D5.title: "绿宝石母岩"
-	quest.345D1000000000D6.quest_desc: ["到这一档，工具料能自给了。"]
-	quest.345D1000000000D6.quest_subtitle: "工具料自给"
-	quest.345D1000000000D6.title: "绿宝石晶簇"
-	quest.345D1000000000D7.quest_desc: [
-		"fluix 是 AE 网络的晶体。"
-		"它要水元素碎片，也要一块绿宝石母岩。"
-	]
-	quest.345D1000000000D7.quest_subtitle: "水元素与星网"
-	quest.345D1000000000D7.title: "fluix 母岩"
-	quest.345D1000000000D8.quest_desc: ["fluix 能长，就不必打陨石。"]
-	quest.345D1000000000D8.quest_subtitle: "星网自己的料"
-	quest.345D1000000000D8.title: "fluix 晶簇"
-	quest.345D1000000000D9.quest_desc: [
-		"远古残骸要至纯元素球。"
-		"四种元素缺一种都做不出来。"
-		"模板是 fluix 母岩。"
-	]
-	quest.345D1000000000D9.quest_subtitle: "四元素一起灌"
-	quest.345D1000000000D9.title: "远古残骸母岩"
-	quest.345D1000000000DA.quest_desc: ["这一档能长，下界就不用再跑。"]
-	quest.345D1000000000DA.quest_subtitle: "最难的那一档"
-	quest.345D1000000000DA.title: "远古残骸晶簇"
-	quest.345D1000000000DB.quest_desc: [
-		"晶簇收的时候有讲究。"
-		"钻头能切精准采集，芽才留得下。"
-		"物质基础到这里收口。"
-	]
-	quest.345D1000000000DB.quest_subtitle: "采的时候别把芽打掉"
-	quest.345D1000000000DB.title: "智能钻头"
 	quest.34D552E8494DF63D.quest_desc: ["用搅拌器制作通红的坚固合金，再用水进行冷却"]
 	quest.34D552E8494DF63D.quest_subtitle: "这样的合金有什么用呢"
 	quest.34D552E8494DF63D.title: "坚固的合金"
@@ -966,13 +855,6 @@
 	quest.39224A23A36F5D89.quest_subtitle: "配得上钢的砧"
 	quest.39224A23A36F5D89.title: "强化铁砧"
 	quest.393915BE0CC8A7A6.title: "IU L1"
-	quest.39E580844A461AC5.quest_desc: [
-		"熔融材料从模具里挤成线材和杆件。"
-		"它和轧机配一对。板与杆从此都不缺。"
-		"线材进包线机，杆件进工作台。"
-	]
-	quest.39E580844A461AC5.quest_subtitle: "挤出来就是一根"
-	quest.39E580844A461AC5.title: "蒸汽挤出机"
 	quest.39F17AE9D43DCF5C.quest_desc: ["哈哈哈，天不亡我，我现在就将那铁矿斩于镐下。"]
 	quest.39F17AE9D43DCF5C.quest_subtitle: "似乎更强大了？"
 	quest.39F9A7586935F24F.quest_desc: [
@@ -1022,13 +904,6 @@
 		"共鸣之铃是嵌入到工具的升级。它能通过拥有此升级的工具右键敲击某类方块，使得附近的同类方块发光。共鸣的范围随升级的等级增加而增加。"
 	]
 	quest.3D94735C2E3745DD.quest_subtitle: "？！强强！？"
-	quest.3EEBC200020CEC1A.quest_desc: [
-		"接上蒸汽和钻管，它一路向下挖。"
-		"工作区域要留空。挖出来的方块自己收。"
-		"记得回来看它。矿满了它不喊你。"
-	]
-	quest.3EEBC200020CEC1A.quest_subtitle: "往地下钻"
-	quest.3EEBC200020CEC1A.title: "蒸汽采石机"
 	quest.3F5A0000000000C1.quest_desc: [
 		"粉碎原型机把一份原矿磨成两份碎矿，磨过的矿在同样一炉里能多出一倍金属。磨机在现实里干的也是这件事：颗粒磨细，脉石才松得开，后面的选别才有得选。"
 		"这一格是整条矿线的入口，洗选、选别、电积都从它这里接出去。磨完直接进熔炼炉也行，那是最省事的一条路，代价是金属收不回全份。"
@@ -1185,12 +1060,12 @@
 	quest.4B07E60F980AB930.quest_subtitle: "精英能量立方"
 	quest.4B07E60F980AB930.title: "存 25.6 MFE"
 	quest.4C2722480E36EC49.quest_desc: [
-		"机身的第一份工作：烧水。"
-		"每三刻吃 2mB 水，出 2mB 蒸汽。"
-		"蒸汽先进管道，再去加热器。"
+		"所有的蒸汽机器都需要能量，而这一切都始于水与火的共舞。"
+		""
+		"搭建你的第一台蒸汽锅炉。接入充足的水源并填入燃料，它将持续产生蒸汽"
 	]
-	quest.4C2722480E36EC49.quest_subtitle: "三刻一烧，水变汽"
-	quest.4C2722480E36EC49.title: "蒸汽锅炉"
+	quest.4C2722480E36EC49.quest_subtitle: "烧开水的起点"
+	quest.4C2722480E36EC49.title: "工业的心脏"
 	quest.4C2DA8313794F9AC.quest_desc: [
 		"做一个水晶催生仓！钢板四角，两块灌注石英压边，中间一块福鲁伊克斯块。"
 		"石英芽种进水里，催生仓贴着它立起来。"
@@ -1261,12 +1136,12 @@
 	quest.553AB7DC3482169F.quest_subtitle: "木锤会获得神器吗"
 	quest.553AB7DC3482169F.title: "星界祭坛"
 	quest.553DE08FF8207EFC.quest_desc: [
-		"你终于不用守在原型机旁边。它一次吃更多，也快得多。"
-		"有的机器下面要垫熔岩。压力调到机器要的那一档。"
-		"加工线的头一道。后面挤压、切割、挤出依次接手。"
+		"早期矿产资源极其珍贵，直接把原矿丢进熔炉简直是暴殄天物。"
+		""
+		"蒸汽粉碎机能将粗矿与原矿碾碎成双份矿粉，大幅提升你的矿物转化率。同时，它也是生产煤粉等基础化工原料的必备机器。"
 	]
-	quest.553DE08FF8207EFC.quest_subtitle: "不用自己动手了"
-	quest.553DE08FF8207EFC.title: "蒸汽粉碎机"
+	quest.553DE08FF8207EFC.quest_subtitle: "告别低效的矿石直烧"
+	quest.553DE08FF8207EFC.title: "双倍快乐"
 	quest.55924749FD9C2A0F.quest_desc: ["一种蕴含魔力的黑曜石，似乎可以通过内置的魔力轨迹来制作很多的东西。"]
 	quest.55F9AE8981565D51.title: "终于不要手搓变速了"
 	quest.560D11F9F119EB2B.quest_desc: ["用铁块大量生产压缩铁，你会很快用到他们的"]
@@ -1300,13 +1175,6 @@
 	]
 	quest.5754619E9CA9D0F0.quest_subtitle: "橡胶变塑料"
 	quest.5754619E9CA9D0F0.title: "乳胶处理单元"
-	quest.57E4815EC1E82AC0.quest_desc: [
-		"蒸汽给它压力，电流转换器给它电。"
-		"它把水拆成氢和氧。你第一次真正接触气体工艺。"
-		"机器下面垫熔岩。液体走胶囊或流体管道取。"
-	]
-	quest.57E4815EC1E82AC0.quest_subtitle: "通了电才算完整"
-	quest.57E4815EC1E82AC0.title: "蒸汽电解器"
 	quest.57EE18783CC19EED.quest_desc: ["把液态经验注入铁板，再放上铁锭，锵！循环三次就能获得压缩铁"]
 	quest.57EE18783CC19EED.quest_subtitle: "注入经验"
 	quest.57EE18783CC19EED.title: "第一批压缩铁"
@@ -2590,12 +2458,11 @@
 	quest.6BB00000000000C9.quest_subtitle: "主世界 16 份巨矿"
 	quest.6BB00000000000C9.title: "地表先看草：巨矿的指示物"
 	quest.6BDDB3A36AADF646.quest_desc: [
-		"青铜锭压成板，板再压成外壳。挤压原型机一条链做完。"
-		"青铜板是蒸汽机壳的料。腐蚀釜出来，这一格就接得上。"
-		"一次多做几块。蒸汽机壳一只就要两块。"
+		"获取你的第一批青铜锭。"
+		"将 铜 与 锡 以 3:1 的比例混合冶炼即可获得青铜。它是制作早期高级工具、管道以及基础机械外壳的必备材料。"
 	]
-	quest.6BDDB3A36AADF646.quest_subtitle: "青铜，第一次配比"
-	quest.6BDDB3A36AADF646.title: "好用的合金"
+	quest.6BDDB3A36AADF646.quest_subtitle: "蒸汽时代的核心材料"
+	quest.6BDDB3A36AADF646.title: "古老的配方"
 	quest.6C12306C5CC22051.title: "蒸汽机"
 	quest.6D0D51897BA54679.title: "EAE/ECO L1"
 	quest.6D1ADE991804CD96.title: "eio pt2"
@@ -2747,12 +2614,8 @@
 	quest.78E153322F7D5F0F.quest_desc: ["如你所见，这是一个胸甲。"]
 	quest.78E153322F7D5F0F.quest_subtitle: "胸甲？？"
 	quest.78F370B8DF9B3140.title: "mek pt3"
-	quest.79789218839D6E7D.quest_desc: [
-		"过热蒸汽从这里变成压力。机器下面垫熔岩，它才转。"
-		"压力调到机器要的那一档。高了不动，低了也不动。"
-		"它得贴着机器放，压力不走管道。不用压力就归零。"
-	]
-	quest.79789218839D6E7D.quest_subtitle: "0 到 4，别调错"
+	quest.79789218839D6E7D.quest_desc: ["将熔岩放在下面并通上过热蒸汽，蒸汽压力调节机会持续消耗过热蒸汽，为周围的设备提供稳定的压力"]
+	quest.79789218839D6E7D.quest_subtitle: "消耗过热蒸汽以输出机械压力"
 	quest.79789218839D6E7D.title: "蒸汽压力调节器"
 	quest.79CF9E63494C3148.quest_desc: [
 		"§a安全升级§f会在压力过大时放出一部分气体，保护好你的机器！不要爆炸！"
@@ -2796,6 +2659,9 @@
 	]
 	quest.7B20000000000110.quest_subtitle: "自动调度与续航"
 	quest.7B20000000000110.title: "编程器与充气站"
+	quest.7B20000000000120.quest_desc: ["用蒸汽机壳制作气动机械框架"]
+	quest.7B20000000000120.quest_subtitle: "又是套娃？"
+	quest.7B20000000000120.title: "气动机械框架"
 	quest.7BFD015338811BC2.quest_desc: ["或许你现在可以尝试狩猎一些动物？哈哈，我是说，你需要它们的皮革。"]
 	quest.7BFD015338811BC2.quest_subtitle: "一块动物身上的皮"
 	quest.7C37F85FE343A710.quest_desc: [

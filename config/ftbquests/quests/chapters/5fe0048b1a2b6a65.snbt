@@ -82,6 +82,15 @@
 				id: "industrialupgrade:basemachine3/steamboiler"
 			}
 			id: "4C2722480E36EC49"
+			rewards: [{
+				count: 16
+				id: "3514DEB4E2B16129"
+				item: {
+					count: 1
+					id: "industrialupgrade:itemingots/bronze_ingot"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				id: "323032CD82CA5D11"
 				item: { count: 1, id: "industrialupgrade:basemachine3/steamboiler" }
@@ -352,21 +361,6 @@
 			y: -12.0d
 		}
 		{
-			dependencies: ["3FFD6CD6131BB41E"]
-			icon: {
-				id: "industrialupgrade:basemachine3/steam_extruder"
-			}
-			id: "39E580844A461AC5"
-			tasks: [{
-				id: "703092FCEB8ED0BD"
-				item: { count: 1, id: "industrialupgrade:basemachine3/steam_extruder" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: -12.0d
-		}
-		{
-			dependencies: ["39E580844A461AC5"]
 			icon: {
 				id: "industrialupgrade:basemachine3/steam_extractor"
 			}
@@ -461,41 +455,6 @@
 				type: "item"
 			}]
 			x: 16.0d
-			y: -4.0d
-		}
-		{
-			dependencies: ["285AC19CE5FBC3ED"]
-			icon: {
-				id: "industrialupgrade:basemachine3/steam_electrolyzer"
-			}
-			id: "57E4815EC1E82AC0"
-			tasks: [{
-				id: "75A1BAD577883F89"
-				item: { count: 1, id: "industrialupgrade:basemachine3/steam_electrolyzer" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: -4.0d
-		}
-		{
-			dependencies: ["57E4815EC1E82AC0"]
-			icon: {
-				id: "industrialupgrade:basemachine3/steam_quarry"
-			}
-			id: "3EEBC200020CEC1A"
-			tasks: [
-				{
-					id: "0C5E60BCE109AC78"
-					item: { count: 1, id: "industrialupgrade:basemachine3/steam_quarry" }
-					type: "item"
-				}
-				{
-					id: "44B734BC73826A16"
-					item: { count: 1, id: "industrialupgrade:basemachine3/quarry_pipe" }
-					type: "item"
-				}
-			]
-			x: 20.0d
 			y: -4.0d
 		}
 		{
