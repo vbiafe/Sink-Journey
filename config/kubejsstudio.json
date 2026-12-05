@@ -17,7 +17,7 @@
   "filesExplorerW": 220,
   "filesConsoleH": 120,
   "recipesBrowserW": 179,
-  "previewH": 107,
+  "previewH": 233,
   "sideListW": 200,
   "pendingHeight": 60,
   "pickerW": 0,
@@ -45,8 +45,8 @@
   "pinnedFiles": [],
   "pinnedFolders": [],
   "favorites": [],
-  "recipesSelected": "kubejs:metallurgy/steel_rod",
-  "recipesSearch": "kubejs:metallurgy/steel_rod",
+  "recipesSelected": "compactcrafting:new_recipe",
+  "recipesSearch": "compactcrafting",
   "tagsRegistry": "item",
   "tagsSelected": "c:doubleplate",
   "tagsSearch": "c:doubleplate",
@@ -59,6 +59,8 @@
   "createSearch": "",
   "filesOpen": [],
   "recentPicks": [
+    "item elementalcraft:culinary_water_synthesizer",
+    "item minecraft:ender_pearl",
     "item astralsorcery:starlight_focus_celestial_crystal",
     "item elementalcraft:purerock",
     "item elementalcraft:purecrystal",
@@ -68,9 +70,7 @@
     "item sjtinkers:osgloglas_ingot",
     "item elementalcraft:elementpipe",
     "item astral_dimension:astranite_hoe",
-    "item elementalcraft:firecrystal_block",
-    "item elementalcraft:earthcrystal_block",
-    "item elementalcraft:strongly_contained_crystal"
+    "item elementalcraft:firecrystal_block"
   ],
   "filesActive": -1
 }

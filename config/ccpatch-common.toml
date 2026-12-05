@@ -1,0 +1,12 @@
+#Miniaturization crafting animation
+[animation]
+	#Render the shrinking crafting preview on the client.
+	#Turn this off to fall back to the unpatched behaviour.
+	enabled = true
+	#How often, in ticks, the server pushes crafting progress to nearby clients.
+	#Lower is smoother but sends more packets.
+	# Default: 2
+	# Range: 1 ~ 20
+	syncIntervalTicks = 2
+	#Interpolate progress between sync packets so the shrink looks continuous.
+	smoothProgress = true
