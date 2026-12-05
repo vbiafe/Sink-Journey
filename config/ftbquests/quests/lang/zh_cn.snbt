@@ -98,6 +98,9 @@
 	quest.05A2CB5351779506.title: "IF pt2"
 	quest.05C904B7B3FB589E.quest_desc: ["我还以为你会喜欢这个。"]
 	quest.05C904B7B3FB589E.quest_subtitle: "美丽的建材"
+	quest.05CCF509B396E854.quest_desc: ["这是星界为数不多能够提供庇护的地方，也许你还能从这里的旅人口中得到一些有用的消息，但我并不希望你去招惹它们。（依我之见，这是一个巨大的黄铁矿脉）"]
+	quest.05CCF509B396E854.quest_subtitle: "会有酒馆之歌吗"
+	quest.05CCF509B396E854.title: "星界旅馆"
 	quest.0688CF0589EE3128.quest_desc: ["你不这么认为吗？"]
 	quest.0688CF0589EE3128.quest_subtitle: "这是一种很漂亮的建材"
 	quest.0700487369043549.title: "EAEP/ECO L2"
@@ -241,6 +244,8 @@
 	quest.0E903C32AE9CC561.quest_desc: ["这究竟是生长在泥泞之中，还是掉落于泥泞之中？"]
 	quest.0E903C32AE9CC561.quest_subtitle: "生于泥泞之中"
 	quest.0E903C32AE9CC561.title: "烂泥之眼"
+	quest.0ECD9C8CCE309188.quest_desc: ["你可以在月球尖刺的遗迹中找到它们的巢穴。"]
+	quest.0ECD9C8CCE309188.quest_subtitle: "噢，大黄蜂"
 	quest.0F63E5FD6083EF59.title: "不要动"
 	quest.0FBCC897FDF2C9DC.quest_desc: ["我从未如此想念过你，亲爱的精密加热仪器。恭喜你现在可以正常熔炼矿物了，那么接下来要面对什么呢？"]
 	quest.0FBCC897FDF2C9DC.quest_subtitle: "精密加热铸型仪器"
@@ -385,6 +390,8 @@
 	quest.1BEE6719FA581EC9.quest_subtitle: "像海一样"
 	quest.1C026C6F6FB3ADC3.quest_desc: ["虚域探索完继续推进血魔法到达T5祭坛，开启辉光石板雏形，经由星辉注能后获得辉光石板，接引星辉之力开启植物魔法。"]
 	quest.1C026C6F6FB3ADC3.title: "虚域"
+	quest.1C44D91D99733EB7.quest_desc: ["那么这东西会有什么用呢？"]
+	quest.1C44D91D99733EB7.quest_subtitle: "你的智慧十分过人"
 	quest.1C94EF2659EE0C30.quest_desc: ["护甲越高，伤害越高。搭配法师法球也是种不错的选择。"]
 	quest.1CB3010EC04C69B5.quest_desc: ["星辉魔法在高版本改动很大，不过别担心，任务会详细说明的"]
 	quest.1CB3010EC04C69B5.quest_subtitle: "熬夜魔法"
@@ -745,6 +752,8 @@
 	quest.2F418266BAA45470.quest_subtitle: "资本家的眼镜"
 	quest.2F67C84DFB5047F8.quest_desc: ["穿越异界，系统降临"]
 	quest.2F67C84DFB5047F8.title: "阶段一"
+	quest.2FEBD1D5A5AEB0EC.quest_desc: ["你就不想在好友挖钻石的时候把他弹走吗，现在有机会了。（在月球尖刺的遗迹中获取）"]
+	quest.2FEBD1D5A5AEB0EC.quest_subtitle: "弹弹弹"
 	quest.2FFEAF4A6C810F1B.quest_desc: [
 		"冶金硅加盐酸，在流体富集器里氯化成三氯硅烷。"
 		"粗料进蒸馏塔，按沸点切掉头尾。"
@@ -887,6 +896,8 @@
 	]
 	quest.3D06F75481652692.quest_subtitle: "强化合金"
 	quest.3D06F75481652692.title: "灌注合金再灌一次"
+	quest.3D86E691F1899A08.quest_desc: ["一种生于虚空的水晶矿石，我能感受到其中庞大的能量，但目前处于惰性状态。"]
+	quest.3D86E691F1899A08.quest_subtitle: "惰性？"
 	quest.3D94735C2E3745DD.quest_desc: [
 		"将工具，护甲或武器放置在黎明石砧后放置一个太古动力核心并用铁匠锤或自动锤敲击可以使该物品获得热量条。你甚至可以放两个太古动力核心来获得一个有热量条的太古动力核心。（"
 		""
@@ -904,6 +915,8 @@
 		"共鸣之铃是嵌入到工具的升级。它能通过拥有此升级的工具右键敲击某类方块，使得附近的同类方块发光。共鸣的范围随升级的等级增加而增加。"
 	]
 	quest.3D94735C2E3745DD.quest_subtitle: "？！强强！？"
+	quest.3EE9811CB1C1A1ED.quest_desc: ["一种生于虚空的水晶矿石，我能感受到其中庞大的能量，但目前处于惰性状态。"]
+	quest.3EE9811CB1C1A1ED.quest_subtitle: "惰性？"
 	quest.3F5A0000000000C1.quest_desc: [
 		"粉碎原型机把一份原矿磨成两份碎矿，磨过的矿在同样一炉里能多出一倍金属。磨机在现实里干的也是这件事：颗粒磨细，脉石才松得开，后面的选别才有得选。"
 		"这一格是整条矿线的入口，洗选、选别、电积都从它这里接出去。磨完直接进熔炼炉也行，那是最省事的一条路，代价是金属收不回全份。"
@@ -1039,6 +1052,8 @@
 	]
 	quest.49CD2F84291610CC.quest_subtitle: "福鲁伊克斯水晶"
 	quest.49CD2F84291610CC.title: "水、石英、红石"
+	quest.4A0E0779DAC6D59E.quest_desc: ["如果你也见识过的话，一定会想带回去栽培一番的。"]
+	quest.4A0E0779DAC6D59E.quest_subtitle: "紫藤"
 	quest.4A1B91231661F70F.quest_desc: ["你的第一个机械动力机壳"]
 	quest.4A1B91231661F70F.quest_subtitle: "安山时代"
 	quest.4A3C44501E2E4EBE.quest_desc: [
@@ -1202,6 +1217,8 @@
 	quest.59416744F8E7ABE8.title: "坚固板"
 	quest.595CA955147065E0.quest_desc: ["如果你喜欢探索的话，可以在折磨庄园的最上层发现一只潜伏者。但如果你忽略了的话，还请去寻找稀有的褪色要塞吧，那你会有你需要的。"]
 	quest.595CA955147065E0.quest_subtitle: "南塔之星！"
+	quest.59830809A9940072.quest_desc: ["也许你可以用它来种植一些星界独有的作物，并且可以通过金骨粉催熟哦。金坷垃，我们要金坷垃。"]
+	quest.59830809A9940072.quest_subtitle: "其实是耕地"
 	quest.599B38AABF39AFD3.quest_desc: [
 		"合金外壳再裹一层，导线换粗，一根过 51 kFE/t。"
 		"线缆只要合金与电路，机器不用换。"
@@ -1369,6 +1386,9 @@
 	quest.5A1B00000000B304.title: "镁与氯的闭环"
 	quest.5A7A4F5ED830FF4C.quest_desc: ["你可能需要很多，但并不用现在制作很多。"]
 	quest.5A7A4F5ED830FF4C.quest_subtitle: "不是石头"
+	quest.5A890A147B68C721.quest_desc: ["一种稀有的结构，仍为其的美丽而震撼，尤是生于虚空之下。"]
+	quest.5A890A147B68C721.quest_subtitle: "传说中的植物园"
+	quest.5A890A147B68C721.title: "紫藤植物园"
 	quest.5A958F86CC00F8C4.quest_desc: ["它浑身散发着一股寒意，来自下界灵魂沙峡谷的灵阶怪的核心。"]
 	quest.5B3A49A203BC09F7.quest_desc: [
 		"末地深处还留着几台机器，都还在转。"
@@ -2368,7 +2388,7 @@
 	]
 	quest.6598E70D2B013335.quest_subtitle: "电流的第一份证词"
 	quest.6598E70D2B013335.title: "研究笔记·电力"
-	quest.66C2D1B525066E9C.quest_desc: ["实质的灵魂与骨块，这里有着比灵魂大师更可怕的东西。"]
+	quest.66C2D1B525066E9C.quest_desc: ["实质的灵魂与骨块，我们能否窃取这样的研究结果呢？"]
 	quest.66C2D1B525066E9C.quest_subtitle: "骨与魂"
 	quest.66C2D1B525066E9C.title: "骨与魂"
 	quest.680B96CC7E209088.quest_desc: ["其中有着四位强而有力的紫水晶骑士守护着这里，或许你可以通过对某种东西使用媚眼来让这些骑士睁一只眼闭一只眼？"]
@@ -2496,6 +2516,8 @@
 	]
 	quest.6FC90AA2AAA16C3F.quest_subtitle: "把炉温顶过钢的熔点"
 	quest.6FC90AA2AAA16C3F.title: "高炉出钢"
+	quest.6FE8FAE07917C3EB.quest_desc: ["些许美丽，可制作为钓竿。"]
+	quest.6FE8FAE07917C3EB.quest_subtitle: "玫瑰色的石英"
 	quest.6FEB76D00E853E79.quest_desc: ["在地底探索的过程中，你发现了一种名为虚空菌丝的方块，它十分特别，在其上方会出现来自虚空的威胁（Void Menace）。"]
 	quest.6FEB76D00E853E79.quest_subtitle: "虚空也会生出獠牙？"
 	quest.6FEB76D00E853E79.title: "虚空之牙"
@@ -2545,6 +2567,9 @@
 	quest.7421786593C68B0E.title: "挤压部件"
 	quest.74556786D4F0C297.quest_desc: ["很显然，你办到了。"]
 	quest.74556786D4F0C297.quest_subtitle: "余烬晶体"
+	quest.747C6F8AC0324F44.quest_desc: ["为什么宝库上会写着64呢，到底需要什么才能打开它。"]
+	quest.747C6F8AC0324F44.quest_subtitle: "我可以钻进箱子里吗"
+	quest.747C6F8AC0324F44.title: "黄铁地下室"
 	quest.749621D809C7995E.quest_desc: [
 		"强化合金再灌 40 mB 强化黑曜石，就是原子合金。"
 		"通用机械最贵的一档零件，一份只有几块。终极电路等它。"
@@ -2617,6 +2642,8 @@
 	quest.79789218839D6E7D.quest_desc: ["将熔岩放在下面并通上过热蒸汽，蒸汽压力调节机会持续消耗过热蒸汽，为周围的设备提供稳定的压力"]
 	quest.79789218839D6E7D.quest_subtitle: "消耗过热蒸汽以输出机械压力"
 	quest.79789218839D6E7D.title: "蒸汽压力调节器"
+	quest.79ACE395595F95DF.quest_desc: ["谁会踩到这样的陷阱，等等，它怎么隐形了。"]
+	quest.79ACE395595F95DF.quest_subtitle: "斯派克"
 	quest.79CF9E63494C3148.quest_desc: [
 		"§a安全升级§f会在压力过大时放出一部分气体，保护好你的机器！不要爆炸！"
 		""
@@ -2998,16 +3025,21 @@
 	]
 	quest.E2E0000000000009.quest_subtitle: "把氢气烧成 FE"
 	quest.E2E0000000000009.title: "燃气发电机"
+	task.0867FC6F35FCDE25.title: "紫藤植物园"
 	task.0DFBBB1E418A4DB5.title: "不要动"
 	task.10982A0E4B18D039.title: "是"
 	task.16CB59152AB27F74.title: "紫水晶圣所"
+	task.183C7C543FF691E7.title: "星界旅馆"
+	task.230AE153EB1AC3CD.title: "燃烧森林"
 	task.2AC49F469C6665ED.title: "不是必需品"
 	task.2BACD5804B80E9B0.title: "我们在末地发现了这些科技"
 	task.31C653416C932CC3.title: "进入末地"
 	task.3A6230E78077EEAC.title: "返回"
+	task.43AABA8A6B2E85A6.title: "黄铁地下室"
 	task.56B0C246EF2CF9A0.title: "折磨庄园"
 	task.64726A79063CB694.title: "褪色堡垒"
 	task.656B81DB0E46C7E1.title: "褪色的电沼"
 	task.70A21E1FCEB06479.title: "探索"
 	task.730D9A7451CA739E.title: "深渊之井"
+	task.74EF07750A76309F.title: "紫水晶图书馆"
 }

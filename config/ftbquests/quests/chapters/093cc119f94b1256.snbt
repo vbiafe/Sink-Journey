@@ -95,15 +95,26 @@
 		}
 		{
 			dependencies: ["52072B5376FAD5B1"]
+			dependency_requirement: "one_completed"
 			id: "680B96CC7E209088"
-			tasks: [{
-				icon: {
-					id: "astral_dimension:astral_sun_stone"
+			tasks: [
+				{
+					icon: {
+						id: "astral_dimension:astral_sun_stone"
+					}
+					id: "16CB59152AB27F74"
+					structure: "astral_dimension:amethyst_sanctuary_hallways"
+					type: "structure"
 				}
-				id: "16CB59152AB27F74"
-				structure: "astral_dimension:amethyst_sanctuary_hallways"
-				type: "structure"
-			}]
+				{
+					icon: {
+						id: "astral_dimension:wisteria_bookshelf"
+					}
+					id: "74EF07750A76309F"
+					structure: "astral_dimension:amethyst_sanctuary_library"
+					type: "structure"
+				}
+			]
 			x: 3.5d
 			y: 2.0d
 		}
@@ -196,8 +207,8 @@
 				item: { count: 1, id: "astral_dimension:ghost_jelly" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: -2.5d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1DD2062C0AC39532"]
@@ -389,8 +400,134 @@
 				item: { count: 1, id: "elementalcraft:inert_crystal" }
 				type: "item"
 			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["58DFBCF1C7916E24"]
+			id: "59830809A9940072"
+			tasks: [{
+				id: "437F29DA7553F658"
+				item: { count: 1, id: "astral_dimension:blooming_dread" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "2FEBD1D5A5AEB0EC"
+			tasks: [{
+				id: "7C80F4DA2F5BF81D"
+				item: { count: 1, id: "astral_dimension:elite_bubble_blower" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "79ACE395595F95DF"
+			tasks: [{
+				id: "0AC3FB6B2650ABA3"
+				item: { count: 1, id: "astral_dimension:rachor_trap" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "0ECD9C8CCE309188"
+			tasks: [
+				{
+					id: "7D40832A4D74F998"
+					item: { count: 1, id: "astral_dimension:solar_membrane" }
+					type: "item"
+				}
+				{
+					id: "46597348CD6A10EB"
+					item: { count: 1, id: "astral_dimension:solar_sting" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "05CCF509B396E854"
+			tasks: [{
+				icon: {
+					id: "astral_dimension:polished_pyrite"
+				}
+				id: "183C7C543FF691E7"
+				structure: "astral_dimension:astral_hotel"
+				type: "structure"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "5A890A147B68C721"
+			tasks: [{
+				icon: {
+					id: "astral_dimension:wisteria_sapling"
+				}
+				id: "0867FC6F35FCDE25"
+				structure: "astral_dimension:wisteria_arboretum"
+				type: "structure"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A890A147B68C721"]
+			id: "6FE8FAE07917C3EB"
+			tasks: [{
+				id: "2F0AAFEF92653D5F"
+				item: { count: 1, id: "astral_dimension:rose_quartz" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5A890A147B68C721"]
+			id: "4A0E0779DAC6D59E"
+			tasks: [{
+				id: "038FCDD1A0E874AD"
+				item: { count: 1, id: "astral_dimension:wisteria_vines" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["13D835AEC19123AF"]
+			id: "747C6F8AC0324F44"
+			tasks: [{
+				icon: {
+					id: "astral_dimension:pyrite_heart"
+				}
+				id: "43AABA8A6B2E85A6"
+				structure: "astral_dimension:pyrite_crypt"
+				type: "structure"
+			}]
 			x: -4.5d
-			y: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["747C6F8AC0324F44"]
+			id: "1C44D91D99733EB7"
+			tasks: [{
+				id: "3E494A908A3A6D70"
+				item: { count: 1, id: "astral_dimension:pyrite_heart" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.0d
 		}
 	]
 }

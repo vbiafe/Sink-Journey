@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["0FBCC897FDF2C9DC"]
 			icon: {
 				id: "create:andesite_alloy"
 			}

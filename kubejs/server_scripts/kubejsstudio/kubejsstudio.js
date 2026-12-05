@@ -143,7 +143,7 @@ ServerEvents.generateData('after_mods', event => {
 // kubejsstudio custom: embers:metal_coefficient/stellar_alloy_block
 ServerEvents.generateData('after_mods', event => {
     event.json(
-      'embers:recipe/metal_coefficient/stellar_alloy_block',
+      'embers:recipe/metal_coefficient/storage_blocks/stellar_alloy',
       {
         "type": "embers:metal_coefficient",
         "block_tag": "c:storage_blocks/stellar_alloy",
@@ -305,6 +305,99 @@ ServerEvents.generateData('after_mods', event => {
           {"item":"elementalcraft:swift_alloy_ingot"}
         ],
         "output": {"count":4,"id":"astralsorcery:aquamarine"}
+      }
+    )
+})
+// kubejsstudio custom: elementalcraft:binding/swift_alloy_ingot
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'elementalcraft:recipe/binding/swift_alloy_ingot',
+      {
+        "type": "elementalcraft:binding",
+        "element_amount": 1250,
+        "element_type": "air",
+        "ingredients": [
+          {"tag":"c:ingots/gold"},
+          {"tag":"c:ingots/drenched_iron"},
+          {"item":"astral_dimension:astranite_ingot"},
+          {"tag":"c:dusts/redstone"},
+          {"item":"elementalcraft:aircrystal"}
+        ],
+        "output": {"count":1,"id":"elementalcraft:swift_alloy_ingot"}
+      }
+    )
+})
+// kubejsstudio custom: elementalcraft:binding/springaline_shard
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'elementalcraft:recipe/binding/springaline_shard',
+      {
+        "type": "elementalcraft:binding",
+        "element_amount": 2500,
+        "element_type": "water",
+        "ingredients": [
+          {"item":"minecraft:amethyst_shard"},
+          {"tag":"c:gems/quartz"},
+          {"item":"elementalcraft:watercrystal"},
+          {"item":"roots:moonglow"}
+        ],
+        "output": {"count":1,"id":"elementalcraft:springaline_shard"}
+      }
+    )
+})
+// kubejsstudio custom: embers:metal_coefficient/storage_blocks/stellar_alloy
+ServerEvents.generateData('after_mods', event => {
+    event.json(
+      'embers:recipe/metal_coefficient/storage_blocks/stellar_alloy',
+      {
+        "type": "embers:metal_coefficient",
+        "block_tag": "c:storage_blocks/stellar_alloy",
+        "coefficient": 10,
+        "neoforge:conditions": [
+          {
+            "type": "almostunified:conditional",
+            "conditions_met": true,
+            "original_conditions": [
+              {
+                "type": "almostunified:conditional",
+                "conditions_met": true,
+                "original_conditions": [
+                  {
+                    "type": "almostunified:conditional",
+                    "conditions_met": true,
+                    "original_conditions": [
+                      {
+                        "type": "almostunified:conditional",
+                        "conditions_met": true,
+                        "original_conditions": [
+                          {
+                            "type": "almostunified:conditional",
+                            "conditions_met": true,
+                            "original_conditions": [
+                              {
+                                "type": "almostunified:conditional",
+                                "conditions_met": true,
+                                "original_conditions": [
+                                  {
+                                    "type": "neoforge:not",
+                                    "value": {
+                                      "type": "neoforge:tag_empty",
+                                      "tag": "c:storage_blocks/stellar_alloy"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     )
 })

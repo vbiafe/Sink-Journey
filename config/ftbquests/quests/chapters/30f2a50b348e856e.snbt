@@ -153,11 +153,14 @@
 				item: { count: 1, id: "elementalcraft:binder" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.0d
 			y: 4.5d
 		}
 		{
-			dependencies: ["098E1DF18EE790D8"]
+			dependencies: [
+				"098E1DF18EE790D8"
+				"30D2487324713B30"
+			]
 			id: "4B019E772A12D448"
 			tasks: [{
 				id: "44C97AF402F6E85F"
@@ -168,7 +171,10 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["098E1DF18EE790D8"]
+			dependencies: [
+				"098E1DF18EE790D8"
+				"30D2487324713B30"
+			]
 			id: "681CA8AD9AF0FC9A"
 			tasks: [{
 				id: "44242427531D5EF1"
@@ -201,24 +207,18 @@
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"4B019E772A12D448"
-				"681CA8AD9AF0FC9A"
-			]
+			dependencies: ["4B1D98ACC61BFB72"]
 			id: "53BC7EB7CF6EDEB2"
 			tasks: [{
 				id: "640F7FE5B72F07C8"
 				item: { count: 1, id: "elementalcraft:inscriber" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -0.5d
+			x: 2.5d
+			y: -1.0d
 		}
 		{
-			dependencies: [
-				"681CA8AD9AF0FC9A"
-				"4B019E772A12D448"
-			]
+			dependencies: ["3719D75099F57A22"]
 			id: "30D2487324713B30"
 			tasks: [{
 				id: "4FB66A29AC8FDFB7"
@@ -226,43 +226,43 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: -0.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["30D2487324713B30"]
+			dependencies: ["4B1D98ACC61BFB72"]
 			id: "780A6916B339605C"
 			tasks: [{
 				id: "25940310653C7142"
 				item: { count: 1, id: "elementalcraft:air_mill_synthesizer" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -2.5d
+			x: 3.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["30D2487324713B30"]
+			dependencies: ["4B1D98ACC61BFB72"]
 			id: "2B9A47090525B327"
 			tasks: [{
 				id: "5FEF7D2D2C7AC771"
 				item: { count: 1, id: "elementalcraft:sculk_cracking_earth_synthesizer" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 4.0d
 			y: -3.5d
 		}
 		{
-			dependencies: ["30D2487324713B30"]
+			dependencies: ["4B1D98ACC61BFB72"]
 			id: "773ED2B2E35C46D2"
 			tasks: [{
 				id: "01457576CFF67E9F"
 				item: { count: 1, id: "elementalcraft:culinary_water_synthesizer" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -4.0d
+			x: 5.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["30D2487324713B30"]
+			dependencies: ["4B1D98ACC61BFB72"]
 			id: "15EEBD75AA689299"
 			tasks: [
 				{
@@ -277,7 +277,21 @@
 				}
 			]
 			x: 6.0d
-			y: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"681CA8AD9AF0FC9A"
+				"4B019E772A12D448"
+			]
+			id: "4B1D98ACC61BFB72"
+			tasks: [{
+				id: "6F10BA670A689E23"
+				item: { count: 1, id: "elementalcraft:strongly_contained_crystal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
 		}
 	]
 }
