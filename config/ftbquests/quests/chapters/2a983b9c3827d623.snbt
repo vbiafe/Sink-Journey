@@ -1,0 +1,20 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2a983b9c3827d623"
+	group: "719C1C90E9CE182E"
+	id: "2A983B9C3827D623"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "45058B7AAC1A4B6F"
+		tasks: [{
+			id: "1494F512BF88DA48"
+			item: { count: 1, id: "thaumaturge:salis_mundus" }
+			type: "item"
+		}]
+		x: 1.0d
+		y: -1.0d
+	}]
+}

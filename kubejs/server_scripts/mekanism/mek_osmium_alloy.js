@@ -16,22 +16,14 @@
 // ============================================================
 
 ServerEvents.recipes(event => {
-    var ALLOY = 'kubejs:alloy_osmium_lumen_black'
+    var ALLOY = 'sjtinkers:osgloglas_ingot'
     var GLOW = 'mekanism:ingot_refined_glowstone'
     var OBSIDIAN = 'mekanism:ingot_refined_obsidian'
 
-    // ---- 1. 合金：EIO 合金炉，一件锇荧锭换三件 ----
+    // ---- 1. 合金：已搬进 Sink Journey Tinkers 的数据包（data/sjtinkers/recipe/alloy_smelting/osgloglas_ingot.json），
+    // 这里只清掉旧 id，避免旧数据包残留 ----
     event.remove({ id: 'kubejs:mekanism/osmium_lumen_black' })
-    event.custom({
-        type: 'enderio:alloy_smelting',
-        energy: 3200,
-        experience: 0.3,
-        inputs: [
-            { count: 2, item: GLOW },
-            { count: 1, item: OBSIDIAN }
-        ],
-        output: { count: 6, id: ALLOY }
-    }).id('kubejs:mekanism/osmium_lumen_black_alloy_smelting')
+    event.remove({ id: 'kubejs:mekanism/osmium_lumen_black_alloy_smelting' })
 
     // ---- 2. 电解分离机：第三段，电解核心 + 锇莹黑合金 ----
     // 原：灌注合金 ×2 / 电解核心 / 铁锭 ×4 / 红石粉 ×2
@@ -47,5 +39,5 @@ ServerEvents.recipes(event => {
     // 上一版写过 `mekanism:enrichment_chamber` / `mekanism:energized_smelter` 的覆写，
     // 删掉那两段就等于回原版，不需要再 remove 一次。
 
-    console.info('[MEK] 锇莹黑合金：EIO 合金炉 2 锇荧锭 + 1 强化黑曜石锭 → 6；电解分离机吃电解核心 + 合金')
+    console.info('[MEK] 锇莹黑合金锭由匠魂附属直出（EIO 合金炉配方已进数据包）；电解分离机吃电解核心 + 合金')
 })

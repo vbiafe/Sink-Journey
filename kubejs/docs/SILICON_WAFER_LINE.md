@@ -125,6 +125,9 @@ z0  XXX      z1  XRX      z2  XXX      z3  XXX
 - 单晶硅 →（激光处理厂 `laser` / 原型激光抛光机 `primal_laser_polisher`）→ 晶圆 `crafting_494` ×4
 - **基础电路板 `circuit_part1` 改为消耗晶圆**（原配方的打火石换成晶圆），
   由它派生的电路板、处理器都要先过晶圆线。
+- 封装集成电路芯片 `circuit_part2`（切割分选机出的标准封装）灌 20 mB 红石，
+  在冶金灌注机里出一块 Mek 的基础电路 `mekanism:basic_control_circuit`
+  （配方 id `kubejs:mekanism/basic_circuit_chip`），Mek 基础段因此多一条不吃锇的路。
 - qmd 那条熔融硅只吃 `493`，所以两条晶圆路线都绕不开电子级这一关。
 
 > 这几条 IU 机器配方在 `RecipesCore` 内存里，靠 kubejs_iu 桥接在 `ServerEvents.loaded`

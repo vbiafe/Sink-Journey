@@ -8,8 +8,8 @@
 //   钢锭 thermalfoundation:352 →  #c:ingots/steel
 //   板 immersiveengineering:2  →  #c:plates/steel
 //   钢质机壳 basicblock:8      →  mekanism:steel_casing
-//   注能锇锭                   →  kubejs:alloy_osmium_lumen_black
-//   锇荧黑曜合金 osgloglas     →  kubejs:alloy_osmium_lumen_black
+//   注能锇锭                   →  sjtinkers:osgloglas_ingot
+//   锇荧黑曜合金 osgloglas     →  sjtinkers:osgloglas_ingot
 //   富集合金 enrichedalloy     →  mekanism:alloy_infused
 //   红合金锭 ore:ingotRedAlloy →  enderio:redstone_alloy_ingot
 //   充能合金（银）锭           →  enderio:energetic_alloy_ingot
@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
     const STEEL = '#c:ingots/steel'
     const PLATE = '#c:plates/steel'
     const CASING = 'mekanism:steel_casing'
-    const ALLOY = 'kubejs:alloy_osmium_lumen_black'
+    const ALLOY = 'sjtinkers:osgloglas_ingot'
     const INF_RED = 'kubejs:infused_redstone'
     const INFUSED = 'mekanism:alloy_infused'
     const REINFORCED = 'mekanism:alloy_reinforced'
@@ -62,8 +62,8 @@ ServerEvents.recipes(event => {
     }).id('mekanism:metallurgic_infuser')
 
     // Enrichment Chamber（:17）灌注红石角 + 基础电路 + 两侧灌注合金 + 钢质机壳
-    // DJ2 两侧是 AE 的晶体催生仓、四角是红合金；本包把四角换成灌注红石：
-    // 第一段要的是「过了灌注红石这道门」，不是「过了锇这道门」。
+    // DJ2 两侧是 AE 的晶体催生仓、四角是红合金；本包把四角换成灌注红石。
+    // 基础电路 2026-12-05 改回原版的锇锭，所以机器本体不吃锇、电路那一环另算。
     add('mekanism:enrichment_chamber', 'mekanism:enrichment_chamber', 1,
         ['ABA', 'CDC', 'ABA'],
         { A: INF_RED, B: CIRCUIT, C: INFUSED, D: CASING })

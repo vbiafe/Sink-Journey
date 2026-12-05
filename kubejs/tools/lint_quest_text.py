@@ -6,8 +6,9 @@
 这些在任务书里会立刻变成 AI 味，玩家读两格就跳过。于是把规矩写进脚本，改文案时先跑一遍。
 
 规矩（硬上限，不改）：
-  1. 一段话里禁止分号（； 和 ;）。
-  2. 标题、副标题不超过 20 字；正文每句不超过 25 字。
+  1. 正文不设机械字数上限（asd-ste100-zh：「优先拆开过密的句子，但不设机械字数上限；中文分号并非一律禁止」）。
+     正文只查「读不出第二种意思」那一层：空话、营销词、名词化、自造对比、术语。
+  2. 标题、副标题不超过 20 字——那是任务书的标签位，不是句子。
   3. 禁止营销形容词：无缝、强大、稳健、极致、丝滑、卓越……
   4. 禁止模糊动词堆砌：需要注意的是、值得一提、有助于、从而、有效地……
   5. 禁止名词化：进行、做出……用一个动词说清楚。
@@ -28,8 +29,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from l2_design import MAIN_CELLS, SPACE_CELLS  # noqa: E402
 
-INSTR_MAX = 20          # 标题、副标题：指令句上限
-DESC_MAX = 25           # 正文：描述句上限
+INSTR_MAX = 20          # 标题、副标题：标签位，压成一句
+DESC_MAX = 0            # 正文：0 = 不设上限（skill 明说不设机械字数上限）
 SENT_SPLIT = re.compile(r"[。！？!?]")
 
 BUZZ = ["无缝", "强大", "稳健", "极致", "丝滑", "卓越", "赋能", "助力", "打造",
@@ -69,12 +70,11 @@ def width(s):
 
 
 def check_text(where, text, limit, problems):
-    for s in sentences(text):
-        n = width(s)
-        if n > limit:
-            problems.append("%s 句子 %d 字（上限 %d）：%s" % (where, n, limit, s))
-    if "；" in text or ";" in text:
-        problems.append("%s 用了分号：%s" % (where, text))
+    if limit:
+        for s in sentences(text):
+            n = width(s)
+            if n > limit:
+                problems.append("%s 句子 %d 字（上限 %d）：%s" % (where, n, limit, s))
     for w in BUZZ:
         if w in text:
             problems.append("%s 营销词「%s」" % (where, w))
@@ -101,6 +101,7 @@ def check_text(where, text, limit, problems):
 
 def main():
     from gen_alien_quests import TEXT
+    from gen_steam_quests import TEXT as STEAM_TEXT
     from mid_design import CHAPTER_CELLS
     problems = []
     for cells in list(CHAPTER_CELLS.values()) + [MAIN_CELLS, SPACE_CELLS]:
@@ -110,22 +111,22 @@ def main():
             check_text("%s 副标题" % key, sub, INSTR_MAX, problems)
             for i, d in enumerate(desc):
                 check_text("%s#%d" % (key, i + 1), d, DESC_MAX, problems)
-            if len(desc) > 3:
-                problems.append("%s 正文 %d 段，DJ2 最多 3 段" % (key, len(desc)))
-    for qid, (title, sub, desc) in TEXT.items():
+            if len([x for x in desc if str(x).strip()]) > 3:
+                problems.append("%s 正文 %d 段，DJ2 最多 3 段（空行不算段）" % (key, len([x for x in desc if str(x).strip()])))
+    for qid, (title, sub, desc) in list(TEXT.items()) + list(STEAM_TEXT.items()):
         check_text("%s 标题" % qid, title, INSTR_MAX, problems)
         check_text("%s 副标题" % qid, sub, INSTR_MAX, problems)
         for i, d in enumerate(desc):
             check_text("%s#%d" % (qid, i + 1), d, DESC_MAX, problems)
-        if len(desc) > 3:
-            problems.append("%s 正文 %d 段，DJ2 最多 3 段" % (qid, len(desc)))
+        if len([x for x in desc if str(x).strip()]) > 3:
+            problems.append("%s 正文 %d 段，DJ2 最多 3 段（空行不算段）" % (qid, len([x for x in desc if str(x).strip()])))
     for p in problems:
         print("FAIL " + p)
     if problems:
         print("\n%d 处不合规。" % len(problems))
         return 1
-    print("文案通过：%d 格，句子长度、分号、术语、动词都对得上。"
-          % (len(MAIN_CELLS) + len(SPACE_CELLS) + len(TEXT)))
+    print("文案通过：%d 格，空话、营销词、名词化、对比框架、术语都对得上。"
+          % (len(MAIN_CELLS) + len(SPACE_CELLS) + len(TEXT) + len(STEAM_TEXT)))
     return 0
 
 

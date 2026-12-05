@@ -15,7 +15,7 @@
 > - `config/astages/simple/astages/item.json`（钢锁在 era.steam）
 > 任务：
 > - `config/ftbquests/quests/chapters/3f5a7c2b9e1d4a60.snbt`「原始时代」（13 步：主线 12 + 支线 1）
-> - `config/ftbquests/quests/chapters/5fe0048b1a2b6a65.snbt`「工业之始」（30 步：主线 14 + 支线 16）
+> - `config/ftbquests/quests/chapters/5fe0048b1a2b6a65.snbt`「工业之始」（25 步：主线 13 + 支线 12）
 > 生成器：`kubejs/tools/gen_iu_quests.py`、`gen_iu_quest_lang.py`
 > 任务结构总表：`kubejs/docs/QUEST_LINES.md`
 

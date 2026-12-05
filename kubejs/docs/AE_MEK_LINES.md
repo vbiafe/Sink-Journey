@@ -12,8 +12,9 @@
 
 基础段的门槛从锇换成两件灌注料，详见 [`INFUSED_REDSTONE_QUARTZ.md`](INFUSED_REDSTONE_QUARTZ.md)：
 
-- **灌注红石**（`kubejs:infused_redstone`）：IU 充能红石居中 + 8 撮红石粉 → 8。基础电路换它当芯，
-  冶金灌注机 / 富集仓 / 通电冶炼炉 / 粉碎机 四台的四角也换成它——第一段从此一个锇都不要；
+- **灌注红石**（`kubejs:infused_redstone`）：IU 充能红石居中 + 8 撮红石粉 → 8。
+  冶金灌注机 / 富集仓 / 通电冶炼炉 / 粉碎机 四台的四角/中列换成它；
+  （基础电路 2026-12-05 已改回原版「锇锭 + 20 mB 红石」，不再吃灌注红石。）
   充能红石走 IU 的**晶体充能器**（电力时代那格 `6E8B42AD1CFCD6E2` 教的机器），
   **第一块由末影龙掉落**（`infused_gates.js` 里的 `EntityEvents.death`）；
 - **灌注赛特斯石英**（`kubejs:infused_certus_quartz`）：1000 mB 矮人燃油 + 8 颗赛特斯石英，

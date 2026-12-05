@@ -83,8 +83,8 @@ def check_chapter(path, lang, problems):
             problems.append("%s 缺正文" % where)
         for i, d in enumerate(desc):
             check_text("%s#%d" % (where, i + 1), d, DESC_MAX, problems)
-        if len(desc) > 3:
-            problems.append("%s 正文 %d 段，DJ2 最多 3 段" % (where, len(desc)))
+        if len([x for x in desc if str(x).strip()]) > 3:
+            problems.append("%s 正文 %d 段，DJ2 最多 3 段（空行不算段）" % (where, len([x for x in desc if str(x).strip()])))
     return len(ids)
 
 
@@ -99,7 +99,7 @@ def main(argv):
     if problems:
         print("\n%d 处不合规。" % len(problems))
         return 1
-    print("文案通过：%d 章 %d 格，句长、分号、术语、动词、段落数都对得上。"
+    print("文案通过：%d 章 %d 格，空话、营销词、名词化、对比框架、术语、段落数都对得上。"
           % (len(targets), total))
     return 0
 

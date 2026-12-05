@@ -59,21 +59,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6F68FF804AA49632"]
-			icon: {
-				id: "mekanismgenerators:heat_generator"
-			}
-			id: "147A66BD1949E30A"
-			tasks: [{
-				id: "0E474964F989D2DC"
-				item: { count: 1, id: "mekanismgenerators:heat_generator" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["147A66BD1949E30A"]
 			icon: {
 				id: "mekanism:basic_universal_cable"
 			}
@@ -129,20 +114,12 @@
 				id: "mekanism:alloy_infused"
 			}
 			id: "591FF33BBB5E6A4D"
-			tasks: [
-				{
-					count: 4L
-					id: "2547F9892DEAC014"
-					item: { count: 1, id: "mekanism:alloy_infused" }
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "3399931F0222B7C8"
-					item: { count: 1, id: "mekanism:basic_control_circuit" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "2547F9892DEAC014"
+				item: { count: 1, id: "mekanism:alloy_infused" }
+				type: "item"
+			}]
 			x: 6.0d
 			y: 0.0d
 		}
@@ -163,43 +140,6 @@
 		{
 			dependencies: ["7619F0B43B6DBDA6"]
 			icon: {
-				id: "ae2:charger"
-			}
-			id: "415E14738BE3B48B"
-			rewards: [{
-				count: 16
-				id: "7E7E335DA00891C6"
-				item: {
-					count: 1
-					id: "ae2:certus_quartz_crystal"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "26D19C1538D313CB"
-				item: { count: 1, id: "ae2:charger" }
-				type: "item"
-			}]
-			x: 2.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["415E14738BE3B48B"]
-			icon: {
-				id: "ae2:fluix_crystal"
-			}
-			id: "49CD2F84291610CC"
-			tasks: [{
-				id: "04C885CF5B23F3DF"
-				item: { count: 1, id: "ae2:fluix_crystal" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["49CD2F84291610CC"]
-			icon: {
 				id: "ae2:inscriber"
 			}
 			id: "5C5178DC16C37A0C"
@@ -217,7 +157,7 @@
 				item: { count: 1, id: "ae2:inscriber" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 4.0d
 			y: 4.0d
 		}
 		{
@@ -246,7 +186,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 8.5d
 			y: 4.0d
 		}
 		{
@@ -265,51 +205,23 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			tasks: [{
-				id: "64CC6055B6EA2819"
-				item: { count: 1, id: "ae2:controller" }
-				type: "item"
-			}]
-			x: 10.0d
+			tasks: [
+				{
+					id: "64CC6055B6EA2819"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+				{
+					id: "0820C894AD72D4B2"
+					item: { count: 1, id: "ae2:drive" }
+					type: "item"
+				}
+			]
+			x: 12.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["60E6DBB858AD041A"]
-			icon: {
-				id: "ae2:energy_acceptor"
-			}
-			id: "118AF447A22EAB3B"
-			tasks: [{
-				id: "70859878BEB04962"
-				item: { count: 1, id: "ae2:energy_acceptor" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["118AF447A22EAB3B"]
-			icon: {
-				id: "ae2:drive"
-			}
-			id: "3CAB66D5F17CA3F3"
-			tasks: [
-				{
-					id: "5C5D80BC31140602"
-					item: { count: 1, id: "ae2:drive" }
-					type: "item"
-				}
-				{
-					id: "1C203C9AE0057049"
-					item: { count: 1, id: "ae2:item_storage_cell_1k" }
-					type: "item"
-				}
-			]
-			x: 14.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["3CAB66D5F17CA3F3"]
 			icon: {
 				id: "ae2:terminal"
 			}
@@ -319,7 +231,7 @@
 				item: { count: 1, id: "ae2:terminal" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 15.0d
 			y: 4.0d
 		}
 		{
@@ -457,7 +369,7 @@
 			y: -3.5d
 		}
 		{
-			dependencies: ["3CAB66D5F17CA3F3"]
+			dependencies: ["60E6DBB858AD041A"]
 			icon: {
 				id: "ae2:cell_component_1k"
 			}
@@ -596,30 +508,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AC45BD5DE566B0C"]
-			icon: {
-				id: "mekanism:ingot_refined_glowstone"
-			}
-			id: "1B1A4055CB185CC1"
-			rewards: [{
-				count: 16
-				id: "1B1A4055CB185CC3"
-				item: {
-					count: 1
-					id: "minecraft:glowstone_dust"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "1B1A4055CB185CC2"
-				item: { count: 1, id: "mekanism:ingot_refined_glowstone" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1B1A4055CB185CC1"]
 			icon: {
 				id: "enderio:alloy_smelter"
 			}
@@ -644,7 +532,7 @@
 		{
 			dependencies: ["1EF29B6758D79363"]
 			icon: {
-				id: "kubejs:alloy_osmium_lumen_black"
+				id: "sjtinkers:osgloglas_ingot"
 			}
 			id: "6AA83E24326B084C"
 			rewards: [{
@@ -660,7 +548,7 @@
 			tasks: [{
 				count: 2L
 				id: "6AA83E24326B084D"
-				item: { count: 1, id: "kubejs:alloy_osmium_lumen_black" }
+				item: { count: 1, id: "sjtinkers:osgloglas_ingot" }
 				type: "item"
 			}]
 			x: 20.0d
@@ -700,7 +588,7 @@
 				id: "4780E38244A5885D"
 				item: {
 					count: 1
-					id: "kubejs:alloy_osmium_lumen_black"
+					id: "sjtinkers:osgloglas_ingot"
 				}
 				type: "item"
 			}]
@@ -712,61 +600,6 @@
 			}]
 			x: 24.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["2E5CFA0A0916AA4C"]
-			icon: {
-				id: "ae2:import_bus"
-			}
-			id: "47374C8D17B38EB9"
-			rewards: [{
-				count: 16
-				id: "10C9C37CE0AA45DA"
-				item: {
-					count: 1
-					id: "ae2:certus_quartz_crystal"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					count: 2L
-					id: "25E8644F5E790E41"
-					item: { count: 1, id: "ae2:import_bus" }
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "413295EB22070362"
-					item: { count: 1, id: "ae2:export_bus" }
-					type: "item"
-				}
-			]
-			x: 22.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["49CD2F84291610CC"]
-			icon: {
-				id: "ae2:growth_accelerator"
-			}
-			id: "4C2DA8313794F9AC"
-			rewards: [{
-				count: 16
-				id: "13F8C06B9436E717"
-				item: {
-					count: 1
-					id: "ae2:certus_quartz_crystal"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "5D863BC118F3AFA9"
-				item: { count: 1, id: "ae2:growth_accelerator" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 7.5d
 		}
 		{
 			dependencies: ["418DAE08F5E9ADBF"]
@@ -815,6 +648,17 @@
 			}]
 			x: 0.0d
 			y: 4.0d
+		}
+		{
+			dependencies: ["486569B3D357D2B4"]
+			id: "20404F2F8DDF054B"
+			tasks: [{
+				id: "64860EA6976024CD"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
 		}
 	]
 }

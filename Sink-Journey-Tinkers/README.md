@@ -19,16 +19,18 @@ moartinkers 与 tinkersaether 不在范围里：前者没有材料落在本包�
 
 | 内容 | 状态 | 位置 |
 | --- | --- | --- |
-| 16 种 plusTiC 材料（13 金属 + 3 合金，`sjtinkers:` 命名空间） | 数据包，已编译 | `data/sjtinkers/tinkering/materials/**`、`data/sjtinkers/recipe/tools/materials/**` |
+| 25 种 plusTiC 材料（16 金属/晶体 + 3 合金 + 神秘 + 实用拓展 7 种，`sjtinkers:` 命名空间） | 数据包，已编译 | `data/sjtinkers/tinkering/materials/**`、`data/sjtinkers/recipe/tools/materials/**` |
 | 原来在 KubeJS 里的 27 种金属（`tconstruct:` 命名空间，id 未改） | 从 `kubejs/` 整体搬进来 | `data/tconstruct/**`、`assets/tconstruct/lang/**` |
 | 四件「工具箱」= 额外强化位（Tinkers' Addons） | 数据包修饰符 + 配方 | `data/sjtinkers/tinkering/modifiers/bonus_modifier_*.json`、`recipe/tools/modifiers/upgrade/**` |
 | 改良 / auto-repair（Tinkers' Addons） | Java 修饰符，按 1.21 的 tick 钩子重写 | `src/main/java/com/vbiafe/sjtinkers/modifier/SJTModifiers.java` |
-| 43 种熔体（16 + 27）+ 浇筑 / 熔化 / 冶炼炉熔锭配方 | Java 流体 + 数据包，已编译 | `src/main/java/.../fluid/SJTFluids.java`、`data/c/tags/fluid/**` |
-| 3 种纯合金（米利恩 / 锇铬 / 锇铱）+ 合金配方 | 数据包 + Java 熔体，已编译 | `data/sjtinkers/recipe/smeltery/alloys/**` |
+| 45 种熔体（18 + 27）+ 浇筑 / 熔化 / 冶炼炉熔锭配方 | Java 流体 + 数据包，已编译 | `src/main/java/.../fluid/SJTFluids.java`、`data/c/tags/fluid/**` |
+| 3 种合金（米利恩 / 锇莹黑 / 锇铱）+ 合金配方；锇莹黑另有锭物品，替代原先 KubeJS 的锇莹黑合金 | 数据包 + Java 熔体，已编译 | `data/sjtinkers/recipe/smeltery/alloys/**` |
 | plusTiC 自定义特性（恶魔之力 / 大地之坚 / 元素 / 光照会 / 自然的祝福 / 法力 / 植物学 / 血腥玛丽 / 时髦 / 奇观 / 防腐 / 最后关头 …） | Java 修饰符，已编译，共 39 个 | `src/main/java/.../modifier/SJTModifiers.java`、`.../modifier/trait/` |
+| EnderIO 合金炉（可选）：锇莹黑 / 锇铱两条按 `c:ingots/*` 标签的合金配方 | 数据包 + `neoforge:mod_loaded` 条件，已编译 | `data/sjtinkers/recipe/alloy_smelting/**` |
+| 三件被匠魂 3 删掉的武器：武士刀 / 西洋剑 / 长剑（含连击、穿刺、蓄力突进） | Java + 数据包，已编译 | `src/main/java/.../item/**`、`data/sjtinkers/tinkering/tool_definitions/**`，见 `docs/TOOLS.md` |
 | 需要 GUI / 网络 / 缺失模组 API 的特性、tinkersaether 模块 | 未做 | 见 `docs/PORT_SCOPE.md` §8 |
 
-**没进游戏跑过。** 目前只做到「数据包路径与 JSON 形状对着匠魂 jar 核过、物品 id 逐个对过模组 jar、
+**没进游戏跑过。**（12-05 起客户端能启动、资源包与 16→25 种材料注册无报错，但世界数据包与工具还没手动验过。） 目前只做到「数据包路径与 JSON 形状对着匠魂 jar 核过、物品 id 逐个对过模组 jar、
 离线编译通过」。验收清单在 `docs/PORT_SCOPE.md` §9。
 
 ## 结构

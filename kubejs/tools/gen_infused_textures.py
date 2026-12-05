@@ -1,18 +1,16 @@
 # -*- coding: utf-8 -*-
 """画「灌注红石」「灌注赛特斯石英」两件中间物的 16×16 贴图。
 
-两件都是「原版打底 + 灌注变色」，不是自己另起一个形状：
+两件都是「原版打底 + 整体换色」，形状一格不动：
 
-  灌注红石     底子是原版红石粉（minecraft:item/redstone）那张粒堆，色板不动，
-               只把正中 2×2 换成琥珀色当芯，最中心一格点到近白——读起来是
-               「一撮红石粉里烧着一团东西」，和原版红石并排也不打架。
+  灌注红石     底子是原版红石粉（minecraft:item/redstone）那张粒堆，
+               整堆按亮度换成琥珀金——原版那族红全部让位给橙金。
   灌注赛特斯   底子是 AE2 的赛特斯石英（ae2:item/certus_quartz_crystal）那丛晶体，
-               形状与明暗照旧，最底一行与左下、右下两丛按亮度换成琥珀（duotone 保亮度），
-               上半那根长晶柱仍是青白——读成下半丛沁透了矮人燃油。
+               整丛换成蜜黄——上半那根长晶柱也一起换，不再留青白。
 
 字符表就是像素图本身：'.' 是透明，其余字母查下面的色板。
-赛特斯的琥珀不是写在表里，而是由 oiled(x, y) 圈范围、soak() 按亮度换色算出来的，
-要改浸到哪一丛只动 oiled()。
+新色板按原图的亮度一一对应排：暗部仍是深褐描边，亮部仍是近白高光，
+只把色相整族挪到琥珀/蜜黄，所以并排看是「同一件东西泡透了」，不是另起一个形状。
 
 用法：
     python kubejs/tools/gen_infused_textures.py            # 出图
@@ -25,15 +23,15 @@ from PIL import Image
 
 OUT = "kubejs/assets/kubejs/textures/item"
 
-# 原版红石的粒堆，色板照原样，另加两个灌注色（k 琥珀、w 近白）
+# 原版红石的粒堆，色板整族换成琥珀金（f 最暗 → d 最亮，与原图明暗一一对应）
 REDSTONE_PALETTE = {
-    "a": (92, 7, 0, 255),
-    "b": (114, 0, 0, 255),
-    "c": (170, 15, 1, 255),
-    "d": (255, 0, 0, 255),
-    "e": (65, 5, 0, 255),
-    "f": (45, 0, 0, 255),
-    "g": (52, 6, 5, 255),
+    "f": (58, 20, 3, 255),
+    "g": (72, 26, 4, 255),
+    "e": (88, 34, 5, 255),
+    "a": (112, 46, 7, 255),
+    "b": (140, 62, 10, 255),
+    "c": (188, 94, 16, 255),
+    "d": (255, 166, 54, 255),
 }
 
 REDSTONE = [
@@ -55,20 +53,17 @@ REDSTONE = [
     "................",
 ]
 
-# 芯：正中 2×2 换成琥珀，最中心一格点到近白
-REDSTONE_GLOW = {(7, 7): "w", (7, 8): "k", (8, 8): "k", (7, 9): "k", (6, 9): "k"}
-
-# AE2 赛特斯石英那丛晶体，色板照原样
+# AE2 赛特斯石英那丛晶体，色板整族换成蜜黄（f 最暗 → c 最亮）
 QUARTZ_PALETTE = {
-    "a": (60, 95, 128, 255),
-    "b": (218, 255, 255, 255),
-    "c": (254, 255, 255, 255),
-    "d": (172, 233, 255, 255),
-    "e": (156, 211, 255, 255),
-    "f": (41, 64, 87, 255),
-    "g": (125, 169, 210, 255),
-    "h": (138, 187, 239, 255),
-    "i": (108, 144, 179, 255),
+    "f": (54, 34, 6, 255),
+    "a": (78, 51, 8, 255),
+    "i": (112, 73, 12, 255),
+    "g": (134, 91, 16, 255),
+    "h": (156, 109, 22, 255),
+    "e": (182, 131, 30, 255),
+    "d": (208, 157, 44, 255),
+    "b": (242, 208, 112, 255),
+    "c": (255, 246, 204, 255),
 }
 
 QUARTZ = [
@@ -90,47 +85,20 @@ QUARTZ = [
     "................",
 ]
 
-# 油浸到哪儿：最底一行整行、以及左下（x≤5）与右下（x≥12）两丛都换成琥珀。
-# 整块换而不是上下淡入——青与琥珀按比例混会发灰，分丛换才读成「下半丛泡透了」。
-OIL_TINT = (1.00, 0.66, 0.26)   # 琥珀色相（乘在原亮度上）
 
-
-def oiled(x, y):
-    return y >= 10 or (x <= 4 and y >= 9) or (x >= 12 and y >= 8)
-
-REDSTONE_EXTRA = {
-    "k": (255, 150, 44, 255),
-    "w": (255, 238, 168, 255),
-}
-
-
-def soak(rgba, w):
-    """按亮度把青色换成琥珀：亮的仍是亮琥珀，描边变成深褐，明暗关系保住。"""
-    if w <= 0:
-        return rgba
-    r, g, b = rgba[0] / 255.0, rgba[1] / 255.0, rgba[2] / 255.0
-    lum = 0.299 * r + 0.587 * g + 0.114 * b
-    warm = [min(1.0, lum * c) for c in OIL_TINT]
-    out = [int(round((1 - w) * c0 * 255 + w * c1 * 255))
-           for c0, c1 in zip((r, g, b), warm)]
-    return (out[0], out[1], out[2], rgba[3])
-
-
-def render(name, rows, palette, extra=None, transform=None):
+def render(name, rows, palette):
     assert len(rows) == 16, f"{name}: {len(rows)} 行"
     for i, row in enumerate(rows):
         assert len(row) == 16, f"{name} 第 {i} 行 {len(row)} 格：{row!r}"
         for ch in row:
-            assert ch == "." or ch in palette or (extra and ch in extra), \
+            assert ch == "." or ch in palette, \
                 f"{name} 第 {i} 行有未定义的颜色 {ch!r}"
     img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
     px = img.load()
     for y, row in enumerate(rows):
         for x, ch in enumerate(row):
-            if ch == ".":
-                continue
-            c = (extra or {}).get(ch) or palette[ch]
-            px[x, y] = transform(x, y, c) if transform else c
+            if ch != ".":
+                px[x, y] = palette[ch]
     path = os.path.join(OUT, f"{name}.png")
     os.makedirs(OUT, exist_ok=True)
     img.save(path)
@@ -138,14 +106,9 @@ def render(name, rows, palette, extra=None, transform=None):
 
 
 def main():
-    red = [list(r) for r in REDSTONE]
-    for (x, y), ch in REDSTONE_GLOW.items():
-        red[y][x] = ch
     made = [
-        render("infused_redstone", ["".join(r) for r in red],
-               REDSTONE_PALETTE, REDSTONE_EXTRA),
-        render("infused_certus_quartz", QUARTZ, QUARTZ_PALETTE,
-               transform=lambda x, y, c: soak(c, 1.0 if oiled(x, y) else 0.0)),
+        render("infused_redstone", REDSTONE, REDSTONE_PALETTE),
+        render("infused_certus_quartz", QUARTZ, QUARTZ_PALETTE),
     ]
     for path, _ in made:
         print("写出", path)

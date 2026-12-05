@@ -3,9 +3,9 @@
 > 日期：2026-11-27（第五轮：整章补齐 43 格、两条主线各占一行重排、文案与配方对齐；
 > 第四轮：外星机壳整件移除；第三轮：改走 EIO 合金炉、通用机械按 DJ2 拆三段）
 > 章节：「外星科技」`514fd6a3f6ee847d.snbt`（分组「科技革命」，43 格）
-> 物品：`kubejs:alloy_osmium_lumen_black`「锇莹黑合金」
-> 脚本：`kubejs/startup_scripts/mekanism/alloy_items.js`（合金注册）、
-> `kubejs/server_scripts/mekanism/mek_osmium_alloy.js`（合金、电解分离机）、
+> 物品：`sjtinkers:osgloglas_ingot`「锇莹黑合金锭」（2026-12-05 起由匠魂附属直出，KubeJS 注册已删）
+> 脚本：`Sink-Journey-Tinkers` 的 `SJTItems`（物品注册）与 `data/sjtinkers/recipe/alloy_smelting/osgloglas_ingot.json`（合金配方）、
+> `kubejs/server_scripts/mekanism/mek_osmium_alloy.js`（电解分离机）、
 > `kubejs/server_scripts/ae2/ae2_core.js`（AE 门禁）、
 > `kubejs/server_scripts/silicon/litho_recipes.js`（光刻机外壳）
 > 任务生成器：`kubejs/tools/gen_alien_quests.py`、`kubejs/tools/gen_stage_litho.py`
@@ -46,7 +46,7 @@
 配方 id `kubejs:mekanism/osmium_lumen_black_alloy_smelting`：
 
 ```
-2× 锇荧锭  +  1× 强化黑曜石锭  →  6× kubejs:alloy_osmium_lumen_black
+2× 锇荧锭  +  1× 强化黑曜石锭  →  6× sjtinkers:osgloglas_ingot
 ```
 
 - `type: enderio:alloy_smelting`，`energy: 3200`，`experience: 0.3`，三个输入格子两格荧锭一格黑曜石；
@@ -71,10 +71,11 @@
 DJ2 的机器进度就是三段（`06. 通用机械` 线）：先给不要锇的机器，再给要锇的，最后给要电解核心的。
 本包照着分，第一段一律回原版配方——锇来得晚，第一段要是也吃合金，整章都得陪着锇一起卡住。
 
-### 3.1 第一段：直接给（改吃灌注红石，一个锇都不要）
+### 3.1 第一段：机器改吃灌注红石
 
-2026-11-27 第二轮把这一段的门槛从锇换成**灌注红石**（`kubejs:infused_redstone`）：
-基础电路不再要锇锭，四台机器的四角也换成灌注红石。两件灌注料的配方与全部改动见
+2026-11-27 第二轮把四台机器的四角/中列从锇换成**灌注红石**（`kubejs:infused_redstone`）；
+2026-12-05 基础电路又改回原版的**锇锭 + 20 mB 红石**，灌注红石只留在机器本体上。
+两件灌注料的配方与全部改动见
 [`INFUSED_REDSTONE_QUARTZ.md`](INFUSED_REDSTONE_QUARTZ.md)。
 
 | 机器 | 配方 | 为什么不能卡 |
@@ -85,7 +86,7 @@ DJ2 的机器进度就是三段（`06. 通用机械` 线）：先给不要锇的
 | 通电冶炼炉 | **灌注红石**四角 + 基础电路 ×2 + 便宜玻璃 ×2 + 钢外壳 | 把富集仓的粉烧成锭 |
 | 粉碎机 | **灌注红石**四角 + 基础电路 ×2 + 岩浆桶 ×2 + 钢外壳 | 黑曜石粉只有它磨得出来，合金链的第一环 |
 
-基础电路本身也换了芯：`灌注红石 + 20 mB 红石`（原来 `锇锭 + 20 mB 红石`）。
+基础电路仍是原版：`锇锭 + 20 mB 红石`（2026-11-27 一度换成灌注红石，2026-12-05 改回）。
 高级 / 精英 / 终极三段这一轮不动，等后面的关键物件定案再补。
 
 ### 3.2 第二段：要锇
